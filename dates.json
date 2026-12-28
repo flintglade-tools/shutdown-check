@@ -6,7 +6,7 @@
    "maker": "OpenAI",
    "date": "2025-06-06",
    "instead": [
-    "gpt-4o"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -16,7 +16,7 @@
    "maker": "OpenAI",
    "date": "2025-06-06",
    "instead": [
-    "gpt-4o"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -26,7 +26,7 @@
    "maker": "OpenAI",
    "date": "2025-06-06",
    "instead": [
-    "gpt-4o"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -36,7 +36,7 @@
    "maker": "OpenAI",
    "date": "2025-07-14",
    "instead": [
-    "gpt-4.1"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -286,7 +286,7 @@
    "maker": "Google",
    "date": "2025-12-09",
    "instead": [
-    "gemini-3.1-flash-lite"
+    "gemini-3.5-flash-lite"
    ],
    "routed": false,
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
@@ -296,7 +296,7 @@
    "maker": "Google",
    "date": "2025-12-09",
    "instead": [
-    "gemini-3.1-flash-lite"
+    "gemini-3.5-flash-lite"
    ],
    "routed": false,
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
@@ -437,7 +437,7 @@
    "date": "2026-03-26",
    "instead": [
     "gpt-6.2-sol",
-    "gpt-4.1"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -448,7 +448,7 @@
    "date": "2026-03-26",
    "instead": [
     "gpt-6.2-sol",
-    "gpt-4.1"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -459,7 +459,7 @@
    "date": "2026-03-26",
    "instead": [
     "gpt-6.2-sol",
-    "gpt-4.1"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -470,7 +470,7 @@
    "date": "2026-03-26",
    "instead": [
     "gpt-6.2-sol",
-    "gpt-4.1"
+    "gpt-6-luna"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -480,7 +480,7 @@
    "maker": "Google",
    "date": "2026-03-31",
    "instead": [
-    "gemini-3.1-flash-lite"
+    "gemini-3.5-flash-lite"
    ],
    "routed": false,
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
@@ -520,7 +520,7 @@
    "maker": "OpenAI",
    "date": "2026-05-07",
    "instead": [
-    "gpt-audio-mini"
+    "gpt-audio-1.5"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -530,7 +530,7 @@
    "maker": "OpenAI",
    "date": "2026-05-07",
    "instead": [
-    "gpt-realtime-mini"
+    "gpt-realtime-2.1-mini"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
@@ -586,7 +586,7 @@
    "maker": "Google",
    "date": "2026-05-25",
    "instead": [
-    "gemini-3.1-flash-lite"
+    "gemini-3.5-flash-lite"
    ],
    "routed": false,
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
@@ -616,7 +616,7 @@
    "maker": "Google",
    "date": "2026-06-01",
    "instead": [
-    "gemini-3.1-flash-lite"
+    "gemini-3.5-flash-lite"
    ],
    "routed": false,
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
@@ -626,7 +626,7 @@
    "maker": "Google",
    "date": "2026-06-01",
    "instead": [
-    "gemini-3.1-flash-lite"
+    "gemini-3.5-flash-lite"
    ],
    "routed": false,
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
@@ -1747,7 +1747,8 @@
    "maker": "OpenAI",
    "date": "2027-01-20",
    "instead": [
-    "gpt-4o-mini-transcribe-2025-12-15"
+    "gpt-live-transcribe",
+    "gpt-transcribe"
    ],
    "routed": false,
    "source": "https://developers.openai.com/api/docs/deprecations"
