@@ -27,7 +27,7 @@ let files = 0;
 const groups = group(findings, today), main = groups.filter((g) => g.places.some((p) => !aside(p.file)));
 if (flag('--json')) console.log(JSON.stringify({ read: dates.read, files, groups }, null, 1));
 else {
-  console.log(groups.length ? '' : `None of ${files} files names a model that ends within ${within} days. Dates read ${dates.read}.`);
+  console.log(groups.length ? '' : `None of ${files} files names a model that ends within ${within} days.`);
   for (const g of groups) {
     const tip = advice(g.model);
     console.log(`${g.model.id}  ${when(g.days)} (${g.model.date})${g.model.instead.length ? `, ${g.model.maker} suggests ${g.model.instead.join(' or ')}` : ''}`);
