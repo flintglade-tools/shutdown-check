@@ -1,0 +1,12 @@
+name: Test
+on: [push, workflow_dispatch]
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test
+      - run: mkdir /tmp/app && echo 'model="tts-1"' > /tmp/app/speak.py
+      - uses: ./
+        with: { path: /tmp/app }

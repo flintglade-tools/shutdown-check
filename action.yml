@@ -1,0 +1,15 @@
+name: AI model shutdown check
+description: Finds AI model names in your code that are switched off, or will be soon, with the date and the maker's suggested replacement.
+branding: { icon: calendar, color: green }
+inputs:
+  within: { description: Warn about models that end within this many days, default: '90' }
+  fail: { description: 'Set to true to fail the run when code names such a model', default: 'false' }
+  path: { description: Folder to look in, default: '.' }
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env: { WITHIN: '${{ inputs.within }}', FAIL: '${{ inputs.fail }}', FOLDER: '${{ inputs.path }}' }
+      run: |
+        strict=(); [ "$FAIL" = true ] && strict=(--strict)
+        node "$GITHUB_ACTION_PATH/check.mjs" "$FOLDER" --within "$WITHIN" "${strict[@]}"

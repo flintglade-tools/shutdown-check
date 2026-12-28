@@ -1,0 +1,12 @@
+{
+  "name": "shutdown-check",
+  "version": "1.0.0",
+  "description": "Finds AI model names in your code that are switched off, or will be soon.",
+  "type": "module",
+  "bin": { "shutdown-check": "check.mjs" },
+  "files": ["check.mjs", "scan.mjs", "dates.json", "keep.py"],
+  "scripts": { "test": "node --test" },
+  "repository": "github:flintglade-tools/shutdown-check",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
