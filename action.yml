@@ -1,4 +1,4 @@
-name: AI model shutdown check
+name: Shutdown check for AI models
 description: Finds AI model names in your code that are switched off, or will be soon, with the date and the maker's suggested replacement.
 branding: { icon: calendar, color: green }
 inputs:
